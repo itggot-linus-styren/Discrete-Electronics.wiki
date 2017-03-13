@@ -1,17 +1,17 @@
-# Foo
-**Bar**
+# Navigations systemet
+**Sökfunktion**
 
-Lorem ipsum
+Olle vill läsa på om XOR-gates och trycker därför på sökrutan och skriver XOR och enter. Därefter dirigeras han om till sidan om XOR-gates.
 
-**Bar**
+**Hyperlänkar**
 
-Lorem ipsum
+Fredrik har tagit upp sidan om logiska grindar och vill läsa mer om de indivduella grindarna som finns och trycker därför på hyperlänken för NAND-gate och han dirigeras om till den motsvarande sidan.
 
-# Foobar
-**Sed**
+# Interaktiva sytemet
+**Starta spelet**
 
-Lorem ipsum
+Efter en lång session av påläsning av logiska grindar så har Yvonne tröttnat på att läsa och vill testa sina nya kunskaper och försöka tillämpa dessa. Hon trycker på fliken för spel och väljer logiska grindar puzzel och är redo att spela.
 
-**Sed**
+**Att spela spelet**
 
-Lorem ipsum
+Yvonne förstår genast hur spelet ska spelas; dra logiska grindar till de tomma rutorna som är sammankopplade med ledningar och genom att välja rätt grindar så ska hon med en viss input på vänster sida få ut en output på höger sida.
