@@ -1,6 +1,6 @@
 # Foo
-## Bar
-## Bar
+**Bar**
+**Bar**
 # Foobar
-## Sed
-## Sed
+**Sed**
+**Sed**
