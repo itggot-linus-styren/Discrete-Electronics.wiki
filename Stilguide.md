@@ -1,3 +1,6 @@
+Rev. 1:
+  - Böt färg från vit till svart på ikoner i sökbaren för att lättare hitta den. Den här ändringen togs fram efter användaretestet.
+
 # Färger
 
 Gråa nyanser:
