@@ -1,25 +1,35 @@
 Rev. 1:
-  - Böt färg från vit till svart på ikoner i sökbaren för att lättare hitta den. Den här ändringen togs fram efter användaretestet.
+  - Böt färg från vit till mörkgrå på ikoner i sökbaren för att lättare hitta den. Den här ändringen togs fram efter användaretestet.
+
+# Typografi
+
+- Titel: 20px Roboto
+- Rubriker: 2em Roboto
+- Underrubriker: 1.5em Roboto
+- Paragrafer: 16px Roboto
+- Listobjekt: 16px Roboto
 
 # Färger
 
-Gråa nyanser:
-#e0e0e0
-#f5f5f5
-#fafafa
-#ffffff
+- Titel: #909090
+- Rubriker: #909090
+- Underrubriker: a0a0a0
+- Paragrafer: #959595
+- Listobjekt: #000000
 
-Primär färg:
+- Header: #d7d7d7
+- Ikoner: #909090
+- Drawer: #fafafa
+- Skuggor: #858585
+- Content: #ffffff
 
-Sekundär färg:
+# Layout
 
-# Wiki Artiklar
+- Drawer: padding left 24px
+- Drawer header: padding top/bottom 21px
+- Drawer listobjekt: padding top/bottom 8px
+- Header: padding right 24px
+- Content: padding left 24px
+- Content rubriker: padding top/down: 8px
 
-Följande riktlinjer är utformade för wiki artiklar som handlar om logiska grindar.
-
-## Språk
-
-Språket bör vara formellt och tydligt.
-
-## Typografi
-
+Undantag för layout är att sandbox sidan inte ska ha någon margin/padding och istället fylla i hela rutan.
