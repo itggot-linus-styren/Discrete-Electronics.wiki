@@ -16,10 +16,12 @@ Rev. 1:
 - Underrubriker: a0a0a0
 - Paragrafer: #959595
 - Listobjekt: #000000
+- Hoverering över listobjekt: #909090
 
 - Header: #d7d7d7
 - Ikoner: #909090
 - Drawer: #fafafa
+- Drawer listobjekt vald: #2196f3
 - Skuggor: #858585
 - Content: #ffffff
 
