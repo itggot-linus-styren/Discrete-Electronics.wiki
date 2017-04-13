@@ -7,6 +7,10 @@ Olle vill läsa på om XOR-gates och trycker därför på sökrutan och skriver 
 
 Fredrik har tagit upp sidan om logiska grindar och vill läsa mer om de indivduella grindarna som finns och trycker därför på hyperlänken för NAND-gate och han dirigeras om till den motsvarande sidan.
 
+**About**
+
+Olle klarade sitt prov galant och vill kontakta skaparen av sidan för att tacka honom. Han navigerar till about och skickar ett mail till addressen som är given.
+
 # Interaktiva sytemet
 **Starta spelet**
 
